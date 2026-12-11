@@ -1,0 +1,6 @@
+{
+  "lists": {
+    "吃什么": [{"name": "米饭套餐", "weight": 1}, {"name": "火锅", "weight": 2}],
+    "去哪玩": [{"name": "公园", "weight": 1}, {"name": "电影院", "weight": 1}]
+  }
+}
